@@ -1,0 +1,16 @@
+body {
+  background: #f6d6b1;
+}
+
+h1,
+p {
+  text-align: center;
+}
+
+a {
+    text-align: center;
+}
+
+img {
+    max-width: 600px;
+}
