@@ -7,10 +7,27 @@ p {
   text-align: center;
 }
 
-a {
-    text-align: center;
+p {
+  display: block;
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  unicode-bidi: isolate;
 }
 
 img {
-    max-width: 600px;
+  max-width: 700px;
+  border-radius: 10px;
+  display: block;
+  margin: 30px auto;
+}
+
+footer {
+  text-align: center;
+}
+
+footer a {
+    margin: 0 10px;
+    color: green;
 }
